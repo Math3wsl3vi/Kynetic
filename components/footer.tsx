@@ -8,7 +8,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Brand */}
           <div className="space-y-4">
-            <div className="text-2xl font-bold text-foreground">STRIDE</div>
+            <div className="text-2xl font-bold text-foreground">Kynetic</div>
             <p className="text-muted-foreground text-sm leading-relaxed">
               Premium athletic wear and footwear for the modern athlete. Elevate your performance with our cutting-edge
               designs.
@@ -115,7 +115,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-border mt-8 pt-8 text-center">
-          <p className="text-muted-foreground text-sm">© 2025 STRIDE. All rights reserved.</p>
+          <p className="text-muted-foreground text-sm">© 2025 Kynetic. All rights reserved.</p>
         </div>
       </div>
     </footer>

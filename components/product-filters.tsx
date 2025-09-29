@@ -14,7 +14,7 @@ const categories = [
 ]
 
 const brands = [
-  { id: "stride", label: "STRIDE", count: 28 },
+  { id: "Kynetic", label: "Kynetic", count: 28 },
   { id: "pro-series", label: "Pro Series", count: 22 },
   { id: "elite", label: "Elite", count: 15 },
   { id: "performance", label: "Performance", count: 12 },

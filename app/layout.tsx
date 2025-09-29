@@ -9,7 +9,7 @@ import { ShoppingCart } from "@/components/shopping-cart"
 import { Suspense } from "react"
 
 export const metadata: Metadata = {
-  title: "STRIDE - Premium Athletic Wear",
+  title: "Kynetic - Premium Athletic Wear",
   description: "Premium athletic wear and footwear for the modern athlete",
   generator: "v0.app",
 }

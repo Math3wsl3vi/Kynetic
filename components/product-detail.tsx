@@ -23,7 +23,7 @@ const getProductData = (id: string) => ({
     "/placeholder.svg?key=shoe4",
   ],
   category: "Shoes",
-  brand: "STRIDE",
+  brand: "Kynetic",
   isNew: true,
   rating: 4.8,
   reviews: 124,

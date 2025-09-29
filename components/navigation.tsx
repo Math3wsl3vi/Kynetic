@@ -17,7 +17,7 @@ export function Navigation() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center">
-            <div className="text-2xl font-bold text-foreground">STRIDE</div>
+            <div className="text-2xl font-bold text-foreground uppercase">Kynetic</div>
           </Link>
 
           {/* Desktop Navigation */}
